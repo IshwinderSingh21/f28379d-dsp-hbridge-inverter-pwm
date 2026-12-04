@@ -27,16 +27,16 @@ Generates four complementary 50 Hz square-wave gate-drive pulses across two ePWM
 ### Hardware Verification (Rigol DSO & Bench Setup)
 
 **Physical Hardware Bench Setup (F28379D + Soldered H-Bridge + 10 Ω / 35 W Load + Rigol DP832):**
-![Hardware Setup](<Inverter(ckt diagram).jpeg>)
+![Hardware Setup](hardware_setup.jpeg)
 
 **Measured Bipolar AC Square-Wave Output Across Load ($V_{\text{amp}} = 9.42\text{ V}$):**
-![Inverter AC Output Waveform](<Inveter(output).jpeg>)
+![Inverter AC Output Waveform](inverter_output.jpeg)
 
 **Leg A Complementary Gate Pulses (`GPIO0` & `GPIO1` — 50 Hz):**
-![Leg A Gate Pulses](leg_a_pulses.png)
+![Leg A Gate Pulses](leg_a_pulses.jpeg)
 
 **Leg B Complementary Gate Pulses (`GPIO2` & `GPIO3` — 50 Hz):**
-![Leg B Gate Pulses](leg_b_pulses.png)
+![Leg B Gate Pulses](leg_b_pulses.jpeg)
 
 **Dead-Band Verification (Non-Overlapping Transition):**
 ![Dead-Band Verification](deadband_zoom.png)
